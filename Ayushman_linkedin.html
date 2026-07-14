@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aayushman Pande , LinkedIn Playbook | Ark Abroad</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink:#0B0F1A; --ink2:#1E2535; --blue:#1A4FD6; --blue-mid:#2563EB; --blue-light:#3B82F6;
+  --blue-pale:#EFF6FF; --blue-pale2:#DBEAFE; --slate:#64748B; --slate-light:#94A3B8;
+  --rule:#E2E8F0; --bg:#F8FAFD; --white:#FFFFFF;
+  --red-bg:#FEF2F2; --red:#991B1B; --red-mid:#DC2626;
+  --green-bg:#F0FDF4; --green:#166534; --green-mid:#16A34A;
+  --amber-bg:#FFFBEB; --amber:#92400E; --amber-mid:#D97706;
+  --serif:'DM Serif Display',Georgia,serif; --sans:'DM Sans',system-ui,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:var(--sans);background:var(--bg);color:var(--ink);font-size:14px;line-height:1.65;}
+.container{max-width:900px;margin:0 auto;padding:64px 40px 100px;}
+.sidebar{width:220px;background:var(--white);border-right:1px solid var(--rule);position:fixed;top:0;left:0;bottom:0;overflow-y:auto;padding:0 0 40px;z-index:100;}
+.sidebar-logo{padding:20px 20px 16px;border-bottom:1px solid var(--rule);margin-bottom:8px;}
+.sidebar-brand{font-size:10px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--blue-mid);margin-bottom:2px;}
+.sidebar-client{font-size:13px;font-weight:600;color:var(--ink);}
+.nav-item{display:flex;align-items:center;gap:10px;padding:9px 20px;cursor:pointer;border-left:3px solid transparent;transition:all 0.15s;}
+.nav-item:hover{background:var(--blue-pale);}
+.nav-item.active{border-left-color:var(--blue-mid);background:var(--blue-pale);}
+.nav-num{font-size:10px;font-weight:700;color:var(--slate-light);min-width:20px;font-family:monospace;}
+.nav-item.active .nav-num{color:var(--blue-mid);}
+.nav-text{font-size:12px;color:var(--slate);line-height:1.3;}
+.nav-item.active .nav-text{color:var(--ink);font-weight:500;}
+.main{margin-left:220px;}
+.section{display:none;}
+.section.active{display:block;}
+.cover{background:var(--ink);color:white;padding:72px 64px 56px;position:relative;overflow:hidden;min-height:320px;}
+.cover::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 80% 50%,rgba(37,99,235,0.22) 0%,transparent 65%),radial-gradient(ellipse at 15% 80%,rgba(26,79,214,0.12) 0%,transparent 50%);pointer-events:none;}
+.cover-inner{position:relative;z-index:1;}
+.cover-kicker{font-size:10px;font-weight:700;letter-spacing:0.18em;color:var(--blue-light);text-transform:uppercase;margin-bottom:18px;}
+.cover-name{font-family:var(--serif);font-size:52px;line-height:1.06;color:white;margin-bottom:16px;}
+.cover-positioning{font-size:16px;color:rgba(255,255,255,0.58);font-weight:300;line-height:1.7;margin-bottom:40px;max-width:580px;}
+.cover-chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:52px;}
+.chip{background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.14);color:rgba(255,255,255,0.82);padding:5px 16px;border-radius:100px;font-size:11.5px;font-weight:500;}
+.chip.primary{background:var(--blue-mid);border-color:var(--blue-mid);color:white;}
+.cover-meta{font-size:11px;color:rgba(255,255,255,0.3);letter-spacing:0.04em;}
+.section-num{font-size:10px;font-weight:700;letter-spacing:0.16em;color:var(--blue-mid);text-transform:uppercase;margin-bottom:6px;}
+.section-title{font-family:var(--serif);font-size:32px;color:var(--ink);margin-bottom:8px;}
+.rule{height:1px;background:var(--rule);margin:20px 0 28px;}
+.card{background:var(--white);border:1px solid var(--rule);border-radius:8px;padding:22px 26px;margin-bottom:16px;}
+.card-accent{border-left:3px solid var(--blue-mid);}
+.card-title{font-size:14px;font-weight:600;color:var(--ink);margin-bottom:4px;}
+.card-sub{font-size:12px;color:var(--slate);margin-bottom:12px;}
+.card-label{font-size:10px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--blue-mid);margin-bottom:8px;}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px;}
+.three-col{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin-bottom:16px;}
+.copy-block{background:var(--blue-pale);border-left:3px solid var(--blue-mid);border-radius:0 6px 6px 0;padding:18px 22px;font-size:13px;line-height:1.75;white-space:pre-wrap;margin-bottom:12px;color:var(--ink2);}
+.copy-label{font-size:9.5px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--blue-mid);margin-bottom:8px;}
+.callout{border-radius:8px;padding:14px 18px;margin-bottom:14px;font-size:13px;line-height:1.65;}
+.callout.green{background:var(--green-bg);border-left:3px solid var(--green-mid);color:var(--green);}
+.callout.amber{background:var(--amber-bg);border-left:3px solid var(--amber-mid);color:var(--amber);}
+.callout.red{background:var(--red-bg);border-left:3px solid var(--red-mid);color:var(--red);}
+.callout.blue{background:var(--blue-pale);border-left:3px solid var(--blue-mid);color:var(--ink2);}
+.score-row{display:flex;align-items:center;gap:12px;margin-bottom:12px;}
+.score-label{font-size:13px;color:var(--ink2);flex:1;}
+.score-bar-wrap{width:140px;height:6px;background:var(--rule);border-radius:3px;overflow:hidden;}
+.score-bar{height:100%;border-radius:3px;}
+.score-bad{background:var(--red-mid);}
+.score-mid{background:var(--amber-mid);}
+.score-ok{background:var(--blue-mid);}
+.score-val{font-size:13px;font-weight:600;width:40px;text-align:right;}
+.skill-pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px;}
+.skill-pill{padding:5px 14px;border-radius:100px;font-size:12px;font-weight:500;}
+.skill-pill.top{background:var(--blue-mid);color:white;font-size:13px;padding:7px 18px;}
+.skill-pill.regular{background:var(--blue-pale2);color:var(--blue);border:1px solid var(--blue-pale);}
+.skill-group-label{font-size:10px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--slate);margin:16px 0 10px;}
+.post-carousel{position:relative;}
+.post-slide{display:none;}
+.post-slide.active{display:block;}
+.post-card{background:white;border:1px solid var(--rule);border-radius:10px;overflow:hidden;margin-bottom:16px;}
+.post-header{background:var(--bg);padding:14px 20px;border-bottom:1px solid var(--rule);display:flex;align-items:center;gap:12px;}
+.post-avatar{width:42px;height:42px;border-radius:50%;background:var(--blue-mid);color:white;font-weight:700;font-size:16px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.post-name{font-size:13px;font-weight:600;color:var(--ink);}
+.post-tagline{font-size:11.5px;color:var(--slate);margin-top:1px;}
+.post-day-pill{font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--blue-mid);background:var(--blue-pale2);border-radius:100px;padding:4px 12px;margin-left:auto;white-space:nowrap;}
+.post-body{padding:20px 22px;font-size:13px;line-height:1.85;color:var(--ink2);white-space:pre-wrap;}
+.post-footer{padding:12px 20px;border-top:1px solid var(--rule);display:flex;justify-content:flex-end;background:var(--bg);}
+.copy-btn{font-size:11.5px;font-weight:600;color:var(--blue-mid);background:white;border:1px solid var(--blue-pale);border-radius:6px;padding:6px 14px;cursor:pointer;letter-spacing:0.02em;transition:background 0.15s;}
+.copy-btn:hover{background:var(--blue-pale2);}
+.copy-btn.copied{color:var(--green);border-color:var(--green-mid);background:var(--green-bg);}
+.post-nav{display:flex;align-items:center;justify-content:space-between;margin-top:4px;}
+.post-nav-btn{font-size:12px;font-weight:600;color:var(--blue-mid);background:white;border:1px solid var(--rule);border-radius:6px;padding:7px 18px;cursor:pointer;transition:background 0.15s;}
+.post-nav-btn:hover{background:var(--blue-pale);}
+.post-nav-btn:disabled{color:var(--slate-light);border-color:var(--rule);cursor:not-allowed;background:white;}
+.post-dots{display:flex;gap:6px;align-items:center;}
+.post-dot{width:7px;height:7px;border-radius:50%;background:var(--rule);transition:background 0.2s;}
+.post-dot.active{background:var(--blue-mid);}
+.company-card{background:white;border:1px solid var(--rule);border-radius:8px;padding:20px 24px;margin-bottom:14px;}
+.company-name{font-size:14px;font-weight:700;color:var(--ink);margin-bottom:2px;}
+.company-type{font-size:12px;color:var(--slate);margin-bottom:12px;}
+.company-roles{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px;}
+.company-role-tag{background:var(--blue-pale2);color:var(--blue);border-radius:4px;padding:3px 10px;font-size:11.5px;font-weight:500;}
+.company-find{font-size:12px;color:var(--slate);}
+.checklist-group{margin-bottom:24px;}
+.checklist-group-label{font-size:10px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--blue-mid);margin-bottom:12px;}
+.checklist-item{display:flex;align-items:flex-start;gap:12px;padding:9px 0;border-bottom:1px solid var(--rule);font-size:13px;color:var(--ink2);line-height:1.55;}
+.checklist-item:last-child{border-bottom:none;}
+.check-box{width:17px;height:17px;border:2px solid var(--rule);border-radius:4px;flex-shrink:0;margin-top:1px;}
+ul.play-list{padding-left:20px;margin:10px 0;}
+ul.play-list li{font-size:13px;line-height:1.65;margin-bottom:6px;color:var(--ink2);}
+.tools-line{font-size:12px;color:var(--slate);font-style:italic;margin-top:12px;padding-top:10px;border-top:1px solid var(--rule);}
+.headline-before{background:var(--red-bg);border:1px solid #FECACA;border-radius:8px;padding:14px 18px;font-size:13px;color:var(--red);margin-bottom:6px;font-weight:600;}
+.headline-after{background:var(--green-bg);border:1px solid #BBF7D0;border-radius:8px;padding:14px 18px;font-size:13px;color:var(--green);margin-bottom:6px;font-weight:600;}
+.diag-col{background:var(--white);border:1px solid var(--rule);border-radius:8px;padding:20px;height:100%;}
+.diag-header{font-size:11px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--slate);margin-bottom:14px;}
+.diag-gap{font-size:13px;color:var(--ink2);padding:7px 0;border-bottom:1px solid var(--rule);line-height:1.5;}
+.diag-gap:last-child{border-bottom:none;}
+.root-cause{font-size:14px;color:var(--slate);font-style:italic;margin-top:20px;padding:16px 20px;background:var(--white);border-radius:8px;border:1px solid var(--rule);line-height:1.65;}
+</style>
+</head>
+<body>
+<div style="display:flex;min-height:100vh">
+<div class="sidebar">
+  <div class="sidebar-logo">
+    <div class="sidebar-brand">Ark Abroad</div>
+    <div class="sidebar-client">Aayushman Pande</div>
+  </div>
+  <div class="nav-item active" onclick="show('s01',this)"><span class="nav-num">01</span><span class="nav-text">Where You Are Now</span></div>
+  <div class="nav-item" onclick="show('s02',this)"><span class="nav-num">02</span><span class="nav-text">Foundations</span></div>
+  <div class="nav-item" onclick="show('s03',this)"><span class="nav-num">03</span><span class="nav-text">Headline</span></div>
+  <div class="nav-item" onclick="show('s04',this)"><span class="nav-num">04</span><span class="nav-text">About Section</span></div>
+  <div class="nav-item" onclick="show('s05',this)"><span class="nav-num">05</span><span class="nav-text">Experience</span></div>
+  <div class="nav-item" onclick="show('s06',this)"><span class="nav-num">06</span><span class="nav-text">Education</span></div>
+  <div class="nav-item" onclick="show('s07',this)"><span class="nav-num">07</span><span class="nav-text">Skills</span></div>
+  <div class="nav-item" onclick="show('s08',this)"><span class="nav-num">08</span><span class="nav-text">Featured and Posts</span></div>
+  <div class="nav-item" onclick="show('s09',this)"><span class="nav-num">09</span><span class="nav-text">Who to Find</span></div>
+  <div class="nav-item" onclick="show('s10',this)"><span class="nav-num">10</span><span class="nav-text">Action Checklist</span></div>
+</div>
+<div class="main" style="flex:1">
+
+<!-- S01 -->
+<div id="s01" class="section active">
+  <div class="cover">
+    <div class="cover-inner">
+      <div class="cover-kicker">LinkedIn Rebuild Playbook</div>
+      <div class="cover-name">Aayushman Pande</div>
+      <div class="cover-positioning">Cyber security graduate who found an exposed API key in a live application, documented it for non-technical stakeholders, and is now building IT support credentials through Google's IT Support certification , targeting helpdesk and service desk roles across Melbourne.</div>
+      <div class="cover-chips">
+        <span class="chip primary">IT Support Analyst</span>
+        <span class="chip">Service Desk</span>
+        <span class="chip">RMIT Cyber Security</span>
+        <span class="chip">Melbourne, VIC</span>
+        <span class="chip">Graduate Visa / 485</span>
+      </div>
+      <div class="cover-meta">Prepared July 2026 &middot; Confidential &middot; Ark Abroad</div>
+    </div>
+  </div>
+  <div class="container">
+    <div class="section-num">Section 01</div>
+    <div class="section-title">Where You Are Right Now</div>
+    <div class="rule"></div>
+    <div class="three-col" style="align-items:start">
+      <div class="diag-col">
+        <div class="diag-header">Profile Score</div>
+        <div class="score-row"><span class="score-label">Headline</span><div class="score-bar-wrap"><div class="score-bar score-bad" style="width:20%"></div></div><span class="score-val">2/10</span></div>
+        <div class="score-row"><span class="score-label">About Section</span><div class="score-bar-wrap"><div class="score-bar score-bad" style="width:10%"></div></div><span class="score-val">1/10</span></div>
+        <div class="score-row"><span class="score-label">Experience</span><div class="score-bar-wrap"><div class="score-bar score-mid" style="width:40%"></div></div><span class="score-val">4/10</span></div>
+        <div class="score-row"><span class="score-label">Skills &amp; Keywords</span><div class="score-bar-wrap"><div class="score-bar score-bad" style="width:20%"></div></div><span class="score-val">2/10</span></div>
+        <div class="score-row"><span class="score-label">Consistency</span><div class="score-bar-wrap"><div class="score-bar score-bad" style="width:30%"></div></div><span class="score-val">3/10</span></div>
+      </div>
+      <div class="diag-col">
+        <div class="diag-header">What Is Costing You Interviews</div>
+        <div class="diag-gap">Headline says "Aspiring SOC Analyst" , wrong role, wrong framing</div>
+        <div class="diag-gap">No About section , recruiter has nothing to read</div>
+        <div class="diag-gap">Showing skills: Flutter, Programming, Vulnerability Management , none are IT Support keywords</div>
+        <div class="diag-gap">Two duplicate BCA entries from the same institution</div>
+        <div class="diag-gap">Five data analytics certifications front-load wrong positioning</div>
+        <div class="diag-gap">Current role showing no framing , Vehicle Detailer with no context</div>
+        <div class="diag-gap">Resume lists Password Cracking as a skill , red flag for helpdesk hiring managers</div>
+      </div>
+      <div class="diag-col">
+        <div class="diag-header">What Is Working</div>
+        <div class="diag-gap">RMIT Master of Cyber Security is a credible local qualification</div>
+        <div class="diag-gap">Real industry placement at a Melbourne organisation</div>
+        <div class="diag-gap">API key discovery is a standout, specific achievement</div>
+        <div class="diag-gap">Google IT Support cert actively in progress , directly relevant</div>
+        <div class="diag-gap">Project portfolio linked via Google Drive</div>
+      </div>
+    </div>
+    <div class="root-cause">The profile signals a cyber security student, not an IT support practitioner. The target role needs completely different keywords, framing, and story. The experience is there. The positioning is not.</div>
+  </div>
+</div>
+
+<!-- S02 -->
+<div id="s02" class="section">
+  <div class="container">
+    <div class="section-num">Section 02</div>
+    <div class="section-title">Profile Foundations</div>
+    <div class="rule"></div>
+    <div class="two-col">
+      <div class="card card-accent">
+        <div class="card-label">Photo</div>
+        <div class="card-title">Professional Headshot</div>
+        <ul class="play-list">
+          <li>Plain light background , white or neutral grey. No outdoor shots, no busy backgrounds.</li>
+          <li>Face fills 70 to 80% of the frame. Looking at the camera. Not cropped at chin or forehead.</li>
+          <li>Business casual minimum , collared shirt or neat top. No hoodies, no casual gear.</li>
+          <li>Natural or soft diffused light. No harsh shadows, no flash glare.</li>
+          <li>800x800px minimum. LinkedIn compresses on upload so start larger.</li>
+        </ul>
+      </div>
+      <div class="card card-accent">
+        <div class="card-label">Banner</div>
+        <div class="card-title">LinkedIn Banner , Canva, 1584x396px</div>
+        <div style="font-size:13px;color:var(--ink2);margin-bottom:12px;">Dark background (#0B0F1A). White or light text. Clean and minimal , no icons, no cluttered visuals.</div>
+        <div class="copy-label">Banner text</div>
+        <div class="copy-block">IT Support and Service Desk Analyst
+Vulnerability Assessment | Windows Environments | Melbourne, VIC</div>
+      </div>
+    </div>
+    <div class="two-col">
+      <div class="card card-accent">
+        <div class="card-label">URL</div>
+        <div class="card-title">Custom Profile URL</div>
+        <div style="font-size:13px;color:var(--ink2);margin-bottom:8px;"><strong>Current:</strong> linkedin.com/in/aayushmanpande-7656371ba</div>
+        <div style="font-size:13px;color:var(--ink2);margin-bottom:10px;"><strong>Suggested:</strong> linkedin.com/in/aayushman-pande-it</div>
+        <div style="font-size:12px;color:var(--slate);">Edit under your profile pane, top right, "Edit public profile and URL." Remove the number suffix. Hyphens only, no spaces.</div>
+      </div>
+      <div class="card card-accent">
+        <div class="card-label">Open to Work</div>
+        <div class="card-title">Set to Recruiters Only</div>
+        <ul class="play-list">
+          <li>IT Support Analyst</li>
+          <li>Help Desk Analyst</li>
+          <li>Service Desk Analyst</li>
+          <li>Desktop Support Technician</li>
+          <li>IT Helpdesk Technician</li>
+          <li>Junior IT Support</li>
+        </ul>
+        <div style="font-size:12px;color:var(--slate);margin-top:10px;">Location: Melbourne, VIC. Workplace: On-site and Hybrid. Start date: Immediately available.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- S03 -->
+<div id="s03" class="section">
+  <div class="container">
+    <div class="section-num">Section 03</div>
+    <div class="section-title">Headline</div>
+    <div class="rule"></div>
+    <div class="callout red">The current headline leads with "Aspiring SOC Analyst" , a role that requires years of experience and is not what you are targeting. It signals ambition in the wrong direction and will cause IT support and helpdesk recruiters to skip the profile.</div>
+    <div class="headline-before">Aspiring SOC Analyst | IT Support | Vulnerability Assessment | Kali Linux, Burp Suite</div>
+    <div style="font-size:12px;color:var(--slate);margin-bottom:28px;">Current (score: 2/10) , wrong target role, no location, no work rights signal</div>
+
+    <div class="card-label" style="margin-bottom:8px;">Primary Headline</div>
+    <div class="headline-after">IT Support Analyst | Service Desk | Vulnerability Assessment | RMIT Cyber Security | Google IT Support Cert | Melbourne | Full Work Rights</div>
+    <div style="font-size:13px;color:var(--ink2);line-height:1.65;margin-bottom:28px;">Opens on the exact job title recruiters filter for in Melbourne. The cyber security and Google cert signal technical grounding. Work Rights tells the hiring team immediately they can proceed without a visa concern.</div>
+
+    <div class="card-label" style="margin-bottom:8px;">Alternate Headline</div>
+    <div class="headline-after">L1 IT Support | Windows Environments | Cyber Security Graduate | RMIT | Google IT Support Cert (In Progress) | Melbourne | Full Work Rights</div>
+    <div style="font-size:13px;color:var(--ink2);line-height:1.65;">Use this version when applying to MSPs and smaller IT services firms where "L1" is the specific title on the job ad. The cyber security background is positioned as technical grounding for support work, not as an aspirational direction.</div>
+  </div>
+</div>
+
+<!-- S04 -->
+<div id="s04" class="section">
+  <div class="container">
+    <div class="section-num">Section 04</div>
+    <div class="section-title">About Section</div>
+    <div class="rule"></div>
+    <div class="callout red">There is currently no About section on this profile. A recruiter who lands on your profile sees one internship entry and a headline that names the wrong role. There is nothing to read and no reason to keep scrolling.</div>
+    <div class="copy-label" style="margin-top:20px;">Paste Into LinkedIn , About</div>
+    <div class="copy-block">At my internship, I was working through a vulnerability assessment on a live application when I stopped to check the public GitHub repository. The API key was sitting there, exposed. My team hadn't flagged it. I found it, documented it, and wrote it into the formal report.
+
+That is how I approach technical problems. Not by running down the obvious list, but by thinking about where the gaps tend to be.
+
+I hold a Master of Cyber Security from RMIT University. Over four months at a Melbourne industry placement, I used Kali Linux, Burpsuite, and OSINT techniques to test a real application and produced a vulnerability report for non-technical stakeholders. I also carry a working foundation in Windows environments, networking fundamentals, and troubleshooting methodology, supported by a Google IT Support Professional Certificate currently in progress.
+
+What I bring:
+
+Hands-on experience conducting and documenting a real vulnerability assessment on a live application.
+
+Familiarity with Windows Server, Active Directory, network troubleshooting, and IT fundamentals built through formal coursework and projects.
+
+The habit of translating technical findings into clear, actionable language for non-technical people.
+
+A Google IT Support Professional Certificate in progress, covering hardware, operating systems, networking, and system administration.
+
+Targeting IT Support, Service Desk, and Helpdesk Analyst roles across Melbourne.
+aayushman.pande@gmail.com | +61 451 193 258</div>
+    <div class="callout green" style="margin-top:14px;">Approximately 220 words. Opens on a specific incident, not a credential list. The "What I bring" block uses plain lines with no symbols, no arrows, no dashes. Copy-paste safe for LinkedIn.</div>
+  </div>
+</div>
+
+<!-- S05 -->
+<div id="s05" class="section">
+  <div class="container">
+    <div class="section-num">Section 05</div>
+    <div class="section-title">Experience</div>
+    <div class="rule"></div>
+
+    <div class="card card-accent">
+      <div class="card-title">Cyber Security Intern</div>
+      <div class="card-sub">Basketball Victoria &bull; Mar 2025 - Jun 2025 &bull; Melbourne, VIC</div>
+      <div style="font-size:12px;color:var(--slate);margin-bottom:10px;font-style:italic;">A Melbourne sporting organisation where Aayushman completed a formal security assessment of their prototype application ahead of a planned public launch.</div>
+      <ul class="play-list">
+        <li>Assessed a prototype web application for security vulnerabilities including XSS, SQL injection, IDOR, file upload weaknesses, and authentication flaws.</li>
+        <li>Found an exposed API key in the application's public GitHub repository , the only team member to identify this specific risk during the assessment.</li>
+        <li>Documented findings in a structured vulnerability report and mapped identified risks against ISO 27001 controls for non-technical stakeholder review.</li>
+        <li>Researched AI-assisted methods for improving cybersecurity defences in small-scale organisations, producing a written recommendation for the client.</li>
+      </ul>
+      <div class="tools-line">Tools: Kali Linux, Burpsuite, FoxyProxy, OSINT, GitHub, Microsoft Word</div>
+    </div>
+
+    <div class="card card-accent">
+      <div class="card-title">Vehicle Detailer</div>
+      <div class="card-sub">Current employer &bull; Melbourne, VIC &bull; Current</div>
+      <div class="callout amber">This role is included for employment continuity only. Keep it on the profile but keep it minimal , two bullets maximum, framed around communication and service, not detailing. Do not feature it above the internship. The internship should always appear first. If your employer's name will cause confusion for IT recruiters, contact Ark Abroad before publishing.</div>
+      <ul class="play-list">
+        <li>Managed daily client interactions and service requests in a high-volume, fast-paced environment.</li>
+        <li>Built communication and attention-to-detail habits that carry into any technical support setting.</li>
+      </ul>
+    </div>
+
+    <div class="callout red">Remove from LinkedIn: "Password Cracking" as a listed skill anywhere on your profile. For IT support and helpdesk roles, this reads as a red flag to hiring managers who are not reading it in a security context. It is appropriate for a penetration testing role, not for L1 support.</div>
+  </div>
+</div>
+
+<!-- S06 -->
+<div id="s06" class="section">
+  <div class="container">
+    <div class="section-num">Section 06</div>
+    <div class="section-title">Education and Certifications</div>
+    <div class="rule"></div>
+
+    <div class="card-label" style="margin-bottom:12px;">Education</div>
+    <div class="card card-accent">
+      <div class="card-title">RMIT University</div>
+      <div class="card-sub">Master of Cyber Security &bull; July 2023 - June 2025 &bull; Melbourne, VIC</div>
+      <div style="font-size:13px;color:var(--ink2);line-height:1.65;">Covered vulnerability assessment, penetration testing, network security, cryptography, security governance, and risk management. The master's gives IT support applications a technical depth signal most helpdesk candidates do not have.</div>
+      <div class="callout amber" style="margin-top:12px;">The LinkedIn profile shows the start date only with no completion year. Add June 2025 as the completion date so recruiters can see the degree is finished. If the degree is still in progress, update the expected date to reflect current status.</div>
+    </div>
+    <div class="card card-accent" style="margin-bottom:28px;">
+      <div class="card-title">Institute of Information Technology and Management (IITM), Delhi</div>
+      <div class="card-sub">Bachelor of Computer Applications (BCA) &bull; August 2019 - July 2022 &bull; Delhi, India</div>
+      <div style="font-size:13px;color:var(--ink2);line-height:1.65;">Covered programming fundamentals, database systems, computer networks, software development, and data analysis. This degree appears twice on your current LinkedIn profile under two separate entries. Remove the duplicate , only one BCA entry should appear.</div>
+      <div class="callout red" style="margin-top:12px;">You currently have two separate education entries for IITM: one listed as "Bachelor's degree, Computer Software and Media Applications" and one as "BCA, Computer Science." These are the same qualification. Delete one. The entry to keep: Bachelor of Computer Applications, August 2019 to July 2022.</div>
+    </div>
+
+    <div class="card-label" style="margin-bottom:12px;">Certifications</div>
+    <div class="card card-accent">
+      <div class="card-title">Google IT Support Professional Certificate</div>
+      <div class="card-sub">Google via Coursera &bull; In Progress</div>
+      <div style="font-size:13px;color:var(--ink2);">This is the most important certification on your profile for IT Support and Helpdesk roles. Keep it listed, mark it as in progress, and update it to completed as soon as you finish. Pin it prominently in your certifications section.</div>
+    </div>
+    <div class="callout amber">The following certifications are on your current LinkedIn profile and should be archived or hidden: Analyze Data to Answer Questions, Data Analysis with R Programming, Foundations: Data Data Everywhere, Ask Questions to Make Data-Driven Decisions. These signal a data analytics path, not an IT support path, and they will cause confusion for recruiters reviewing your profile for helpdesk roles. Keep them on your resume only if relevant to a specific role you are applying for.</div>
+  </div>
+</div>
+
+<!-- S07 -->
+<div id="s07" class="section">
+  <div class="container">
+    <div class="section-num">Section 07</div>
+    <div class="section-title">Skills</div>
+    <div class="rule"></div>
+
+    <div class="card-label" style="margin-bottom:10px;">Top 5 , Reorder These to Front</div>
+    <div class="skill-pills">
+      <span class="skill-pill top">IT Support</span>
+      <span class="skill-pill top">Help Desk Support</span>
+      <span class="skill-pill top">Windows Administration</span>
+      <span class="skill-pill top">Technical Troubleshooting</span>
+      <span class="skill-pill top">Active Directory</span>
+    </div>
+    <div style="font-size:12px;color:var(--slate);margin-bottom:24px;">These are the five terms that appear most often in Melbourne IT Support and Helpdesk job ads. They are what recruiters search for in LinkedIn Talent Search. Pin these five first before adding anything else.</div>
+
+    <div class="skill-group-label">Technical Support</div>
+    <div class="skill-pills">
+      <span class="skill-pill regular">Windows Server</span>
+      <span class="skill-pill regular">Microsoft Office 365</span>
+      <span class="skill-pill regular">Remote Desktop Support</span>
+      <span class="skill-pill regular">Network Troubleshooting</span>
+      <span class="skill-pill regular">Hardware Installation</span>
+      <span class="skill-pill regular">Ticket Management</span>
+      <span class="skill-pill regular">ITIL Framework</span>
+      <span class="skill-pill regular">Technical Documentation</span>
+    </div>
+
+    <div class="skill-group-label">Security (Relevant to IT Support)</div>
+    <div class="skill-pills">
+      <span class="skill-pill regular">Vulnerability Assessment</span>
+      <span class="skill-pill regular">Kali Linux</span>
+      <span class="skill-pill regular">Burpsuite</span>
+      <span class="skill-pill regular">Information Security</span>
+      <span class="skill-pill regular">Penetration Testing</span>
+    </div>
+
+    <div class="skill-group-label">Domain</div>
+    <div class="skill-pills">
+      <span class="skill-pill regular">IT Service Management</span>
+      <span class="skill-pill regular">Customer Service</span>
+      <span class="skill-pill regular">ISO 27001</span>
+      <span class="skill-pill regular">Incident Management</span>
+      <span class="skill-pill regular">Root Cause Analysis</span>
+    </div>
+
+    <div class="card-label" style="margin-top:28px;margin-bottom:14px;">Languages</div>
+    <div class="three-col">
+      <div class="card">
+        <div class="card-title">English</div>
+        <div style="font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--blue-mid);margin-bottom:8px;">Full Professional</div>
+        <div style="font-size:12px;color:var(--ink2);">Working language for all IT support and helpdesk roles in Melbourne. Your communication under pressure is a core part of L1 support.</div>
+      </div>
+      <div class="card">
+        <div class="card-title">Hindi</div>
+        <div style="font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--blue-mid);margin-bottom:8px;">Native</div>
+        <div style="font-size:12px;color:var(--ink2);">Useful across the Indian-origin professional network in Melbourne tech and IT services, which is significant in this sector.</div>
+      </div>
+      <div class="card">
+        <div class="card-title">Nepali</div>
+        <div style="font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--blue-mid);margin-bottom:8px;">Add if applicable</div>
+        <div style="font-size:12px;color:var(--ink2);">If you speak Nepali or another language at native level, add it here. Languages are visible in recruiter search and can open doors in multilingual support teams.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- S08 -->
+<div id="s08" class="section">
+  <div class="container">
+    <div class="section-num">Section 08</div>
+    <div class="section-title">Featured Section and Posts</div>
+    <div class="rule"></div>
+
+    <div class="card-label" style="margin-bottom:14px;">Featured Pins , In This Order</div>
+    <div class="three-col" style="margin-bottom:36px;">
+      <div class="card">
+        <div style="font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--blue-mid);margin-bottom:6px;">Pin 1</div>
+        <div class="card-title">Your First Post</div>
+        <div style="font-size:12px;color:var(--ink2);">Pin the Day 1 post immediately after publishing. This is the first thing a recruiter sees in Featured. A post about a real technical incident reads far better than a certificate screenshot.</div>
+      </div>
+      <div class="card">
+        <div style="font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--blue-mid);margin-bottom:6px;">Pin 2</div>
+        <div class="card-title">RMIT Cyber Security Degree</div>
+        <div style="font-size:12px;color:var(--ink2);">Pin your RMIT Master of Cyber Security certificate or LinkedIn education card. The RMIT brand is recognised by Melbourne IT hiring managers and anchors the technical credibility.</div>
+      </div>
+      <div class="card">
+        <div style="font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--blue-mid);margin-bottom:6px;">Pin 3</div>
+        <div class="card-title">Vulnerability Assessment Report Sample</div>
+        <div style="font-size:12px;color:var(--ink2);">A screenshot or brief write-up from your Google Drive portfolio , the vulnerability report from the Basketball Victoria placement. A concrete work sample carries more than any certification.</div>
+      </div>
+    </div>
+
+    <div class="card-label" style="margin-bottom:16px;">Three Posts , Ten Days</div>
+    <div class="post-carousel">
+      <div class="post-slides">
+
+        <div class="post-slide active">
+          <div class="post-card">
+            <div class="post-header">
+              <div class="post-avatar">AP</div>
+              <div>
+                <div class="post-name">Aayushman Pande</div>
+                <div class="post-tagline">IT Support Analyst | Service Desk | Vulnerability Assessment | Melbourne</div>
+              </div>
+              <div class="post-day-pill">Day 1</div>
+            </div>
+            <div class="post-body">Most cyber students learn how to find the vulnerability. Nobody teaches you how to explain it to someone who has never heard of an API.
+
+At my internship, I found an exposed credential sitting in a public repository. My team hadn't spotted it. I had.
+
+The hard part wasn't finding it.
+
+The hard part was writing a report that a non-technical stakeholder could read, understand, and actually act on.
+
+The technical skill gets you in the room.
+
+What keeps you there is the ability to translate what you found into a decision someone else can make.
+
+That skill doesn't get taught in lectures.
+
+What's the hardest technical finding you've had to explain to a non-technical person?</div>
+            <div class="post-footer"><button class="copy-btn">Copy post</button></div>
+          </div>
+        </div>
+
+        <div class="post-slide">
+          <div class="post-card">
+            <div class="post-header">
+              <div class="post-avatar">AP</div>
+              <div>
+                <div class="post-name">Aayushman Pande</div>
+                <div class="post-tagline">IT Support Analyst | Service Desk | Vulnerability Assessment | Melbourne</div>
+              </div>
+              <div class="post-day-pill">Day 5</div>
+            </div>
+            <div class="post-body">I sent 250 applications before I changed my approach.
+
+Not 25. Not 50. Two hundred and fifty.
+
+After each rejection, I updated the resume. Changed the format. Rewrote the summary. Applied somewhere new.
+
+What I didn't change was how I was telling my story.
+
+I was listing what I had studied. Not what I had actually done.
+
+The internship where I found a live security vulnerability nobody else caught. The report that went to real stakeholders. The moment I was the only one on the team who thought to check the repository.
+
+None of that was visible in a way that read as experience.
+
+The skills were there. The story wasn't.
+
+What's the one thing you changed that actually moved the needle in your job search?</div>
+            <div class="post-footer"><button class="copy-btn">Copy post</button></div>
+          </div>
+        </div>
+
+        <div class="post-slide">
+          <div class="post-card">
+            <div class="post-header">
+              <div class="post-avatar">AP</div>
+              <div>
+                <div class="post-name">Aayushman Pande</div>
+                <div class="post-tagline">IT Support Analyst | Service Desk | Vulnerability Assessment | Melbourne</div>
+              </div>
+              <div class="post-day-pill">Day 10</div>
+            </div>
+            <div class="post-body">There are hundreds of IT helpdesk roles open in Melbourne right now. Most entry-level candidates are applying to all of them.
+
+The roles that move fastest are L1 positions at MSPs. They are not looking for someone who knows the MITRE ATT&amp;CK framework.
+
+They are looking for someone who can speak calmly to a person whose laptop died thirty minutes before a presentation.
+
+The candidates who get those calls back are not always the most technically qualified.
+
+They are the ones who make a stressed person feel like the problem is being handled.
+
+Technical knowledge and clear communication under pressure are not the same skill.
+
+In L1 support, you need both.
+
+What do you think MSPs actually prioritise when they hire for Level 1 support?</div>
+            <div class="post-footer"><button class="copy-btn">Copy post</button></div>
+          </div>
+        </div>
+
+      </div>
+      <div class="post-nav">
+        <button class="post-nav-btn" id="prevBtn" onclick="changeSlide(-1)" disabled>Previous</button>
+        <div class="post-dots">
+          <div class="post-dot active" id="dot-0"></div>
+          <div class="post-dot" id="dot-1"></div>
+          <div class="post-dot" id="dot-2"></div>
+        </div>
+        <button class="post-nav-btn" id="nextBtn" onclick="changeSlide(1)">Next</button>
+      </div>
+    </div>
+    <div class="callout blue" style="margin-top:20px;">After Day 10, post twice a week and comment on IT and tech posts daily. That is the maintenance plan. Consistency matters more than frequency.</div>
+  </div>
+</div>
+
+<!-- S09 -->
+<div id="s09" class="section">
+  <div class="container">
+    <div class="section-num">Section 09</div>
+    <div class="section-title">Who to Find and What to Say</div>
+    <div class="rule"></div>
+
+    <div class="card-label" style="margin-bottom:8px;">Connection Note Template</div>
+    <div class="copy-block" style="margin-bottom:6px;">Hi [Name], I am an IT and cyber security graduate in Melbourne with hands-on vulnerability assessment experience and a Google IT Support certificate in progress. I follow [Company]'s work in IT services and would value connecting.</div>
+    <div style="font-size:12px;color:var(--slate);margin-bottom:24px;">214 characters. Personalise the bracketed items before sending. The ask is the connection , do not pitch a role in the first message.</div>
+
+    <div class="card-label" style="margin-bottom:8px;">LinkedIn Search String</div>
+    <div class="copy-block" style="margin-bottom:28px;">"IT Support" OR "Help Desk" OR "Service Desk" Melbourne -"senior" -"manager" -"director"</div>
+
+    <div class="card-label" style="margin-bottom:14px;">Target Companies</div>
+
+    <div class="company-card">
+      <div class="company-name">Datacom</div>
+      <div class="company-type">IT managed services and technology solutions, Melbourne</div>
+      <div class="company-roles">
+        <span class="company-role-tag">L1 Service Desk Analyst</span>
+        <span class="company-role-tag">IT Support Technician</span>
+        <span class="company-role-tag">Help Desk Analyst</span>
+      </div>
+      <div class="company-find">Who to find: IT Service Delivery Manager, Service Desk Team Lead, Talent Acquisition (Technology)</div>
+    </div>
+
+    <div class="company-card">
+      <div class="company-name">DXC Technology</div>
+      <div class="company-type">Global IT services and digital transformation, Melbourne</div>
+      <div class="company-roles">
+        <span class="company-role-tag">Service Desk Analyst</span>
+        <span class="company-role-tag">IT Support Specialist</span>
+        <span class="company-role-tag">Junior IT Technician</span>
+      </div>
+      <div class="company-find">Who to find: Service Delivery Lead, IT Operations Manager, Graduate Recruiter</div>
+    </div>
+
+    <div class="company-card">
+      <div class="company-name">First Focus IT</div>
+      <div class="company-type">Australian MSP, actively expanding with Melbourne operations</div>
+      <div class="company-roles">
+        <span class="company-role-tag">L1 IT Support Technician</span>
+        <span class="company-role-tag">Help Desk Technician</span>
+        <span class="company-role-tag">IT Support Analyst</span>
+      </div>
+      <div class="company-find">Who to find: Service Desk Manager, IT Team Lead, Operations Manager</div>
+    </div>
+
+    <div class="company-card">
+      <div class="company-name">Beyond the Box</div>
+      <div class="company-type">Melbourne-based MSP, Essendon, actively hiring IT Support Technicians including graduates</div>
+      <div class="company-roles">
+        <span class="company-role-tag">IT Support Technician</span>
+        <span class="company-role-tag">Junior Help Desk Analyst</span>
+      </div>
+      <div class="company-find">Who to find: Managing Director, IT Service Manager, Senior Support Technician</div>
+    </div>
+
+    <div class="company-card">
+      <div class="company-name">NTT DATA</div>
+      <div class="company-type">Global IT services and managed solutions, Melbourne</div>
+      <div class="company-roles">
+        <span class="company-role-tag">Service Desk Analyst</span>
+        <span class="company-role-tag">IT Support Officer</span>
+        <span class="company-role-tag">Junior IT Analyst</span>
+      </div>
+      <div class="company-find">Who to find: Service Delivery Manager, Talent Acquisition (Technology), IT Team Lead</div>
+    </div>
+
+    <div class="company-card">
+      <div class="company-name">Brennan IT</div>
+      <div class="company-type">Australian-owned MSP with Melbourne operations and active helpdesk hiring</div>
+      <div class="company-roles">
+        <span class="company-role-tag">L1 Help Desk Analyst</span>
+        <span class="company-role-tag">IT Support Technician</span>
+        <span class="company-role-tag">Service Desk Consultant</span>
+      </div>
+      <div class="company-find">Who to find: Service Desk Manager, People and Culture (Technology), Senior Technician</div>
+    </div>
+
+    <div class="company-card">
+      <div class="company-name">Telstra</div>
+      <div class="company-type">National telecommunications and enterprise IT services, Melbourne headquarters</div>
+      <div class="company-roles">
+        <span class="company-role-tag">IT Support Analyst</span>
+        <span class="company-role-tag">Technical Support Officer</span>
+        <span class="company-role-tag">Service Desk Consultant</span>
+      </div>
+      <div class="company-find">Who to find: IT Operations Lead, Early Careers Recruiter, Service Delivery Manager</div>
+    </div>
+
+    <div class="company-card">
+      <div class="company-name">Dialog IT</div>
+      <div class="company-type">Australian IT solutions and managed services, Melbourne</div>
+      <div class="company-roles">
+        <span class="company-role-tag">Junior IT Support</span>
+        <span class="company-role-tag">Help Desk Analyst</span>
+        <span class="company-role-tag">IT Service Desk Officer</span>
+      </div>
+      <div class="company-find">Who to find: IT Manager, Service Delivery Lead, Talent Partner (Technology)</div>
+    </div>
+  </div>
+</div>
+
+<!-- S10 -->
+<div id="s10" class="section">
+  <div class="container">
+    <div class="section-num">Section 10</div>
+    <div class="section-title">In Order. Do Not Skip Ahead.</div>
+    <div class="rule"></div>
+
+    <div class="checklist-group">
+      <div class="checklist-group-label">Day 1 , Foundations</div>
+      <div class="checklist-item"><div class="check-box"></div>Update profile photo , plain background, face fills frame, business casual</div>
+      <div class="checklist-item"><div class="check-box"></div>Upload new banner , Canva, 1584x396px, dark background, IT support text from Section 02</div>
+      <div class="checklist-item"><div class="check-box"></div>Update custom URL to linkedin.com/in/aayushman-pande-it</div>
+      <div class="checklist-item"><div class="check-box"></div>Enable Open to Work (Recruiters Only) with the six role titles from Section 02</div>
+    </div>
+
+    <div class="checklist-group">
+      <div class="checklist-group-label">Day 1 to 2 , Copy</div>
+      <div class="checklist-item"><div class="check-box"></div>Replace headline with primary option from Section 03</div>
+      <div class="checklist-item"><div class="check-box"></div>Paste About section from Section 04</div>
+      <div class="checklist-item"><div class="check-box"></div>Add completion year (June 2025) to RMIT degree on LinkedIn</div>
+      <div class="checklist-item"><div class="check-box"></div>Remove the duplicate BCA entry from IITM , keep only one, dated August 2019 to July 2022</div>
+      <div class="checklist-item"><div class="check-box"></div>Archive or hide all data analytics certifications from LinkedIn (keep Google IT Support cert only)</div>
+      <div class="checklist-item"><div class="check-box"></div>Remove Password Cracking from skills anywhere it appears</div>
+      <div class="checklist-item"><div class="check-box"></div>Update skills to match Section 07 and reorder top five to the front</div>
+      <div class="checklist-item"><div class="check-box"></div>Add the Vehicle Detailer role with two bullets from Section 05</div>
+    </div>
+
+    <div class="checklist-group">
+      <div class="checklist-group-label">Day 1 , Content</div>
+      <div class="checklist-item"><div class="check-box"></div>Post Day 1 content from Section 08</div>
+      <div class="checklist-item"><div class="check-box"></div>Pin Day 1 post to Featured immediately after publishing</div>
+      <div class="checklist-item"><div class="check-box"></div>Pin RMIT degree card to Featured as Pin 2</div>
+    </div>
+
+    <div class="checklist-group">
+      <div class="checklist-group-label">Day 3 , Outreach</div>
+      <div class="checklist-item"><div class="check-box"></div>Send five connection requests to IT support contacts at target companies from Section 09</div>
+      <div class="checklist-item"><div class="check-box"></div>Comment on two posts from IT support or MSP professionals in Melbourne</div>
+    </div>
+
+    <div class="checklist-group">
+      <div class="checklist-group-label">Day 5 and Day 10</div>
+      <div class="checklist-item"><div class="check-box"></div>Post Day 5 content from Section 08</div>
+      <div class="checklist-item"><div class="check-box"></div>Follow up with any connections accepted since Day 3</div>
+      <div class="checklist-item"><div class="check-box"></div>Post Day 10 content from Section 08</div>
+      <div class="checklist-item"><div class="check-box"></div>Send first three outreach messages using the connection note from Section 09</div>
+      <div class="checklist-item"><div class="check-box"></div>Pin vulnerability assessment portfolio sample to Featured as Pin 3</div>
+    </div>
+
+    <div style="font-size:13px;color:var(--ink2);line-height:1.75;margin:8px 0 32px;padding:20px;background:var(--white);border:1px solid var(--rule);border-radius:8px;">Right now, the profile is invisible to IT support recruiters because it signals the wrong role and has no story for them to read. A rebuilt profile shifts that signal. The API key discovery is a specific, memorable detail that no other candidate in Melbourne has , and in a market where most helpdesk applicants have identical profiles, that detail is what gets a recruiter to pause. Realistically, a rebuilt profile paired with consistent outreach to MSPs will start generating responses within two to three weeks. The Google IT Support certificate completing will strengthen that further. Target: first interview within four to six weeks of launch.</div>
+
+    <div class="card-label" style="margin-bottom:14px;">Recommendations</div>
+    <div class="two-col">
+      <div class="card card-accent">
+        <div style="font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--blue-mid);margin-bottom:6px;">Priority 1</div>
+        <div class="card-title">Basketball Victoria Internship Supervisor</div>
+        <div style="font-size:12px;color:var(--slate);margin-bottom:10px;">Best placed to speak to the quality of the vulnerability assessment work and the professional output you delivered to a real organisation.</div>
+        <div class="copy-label">Paste-ready message</div>
+        <div class="copy-block" style="font-size:12px;">Hi [Name], I am rebuilding my LinkedIn as I move into the job market and a short recommendation from you about my work on the BV Passport assessment would carry real weight. Could you write a few lines about the vulnerability report and the findings I delivered? Happy to draft something for you to edit if that helps. Thank you.</div>
+      </div>
+      <div class="card card-accent">
+        <div style="font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--blue-mid);margin-bottom:6px;">Priority 2</div>
+        <div class="card-title">RMIT Lecturer or Project Supervisor</div>
+        <div style="font-size:12px;color:var(--slate);margin-bottom:10px;">Best placed to speak to your analytical approach, technical depth, and performance during the master's program.</div>
+        <div class="copy-label">Paste-ready message</div>
+        <div class="copy-block" style="font-size:12px;">Hi [Name], I am updating my LinkedIn as I move into the job market and it would mean a lot to have a short recommendation about my work in [subject or project name]. Even two or three lines about how I approach problems would help a lot. Happy to draft something for you to edit. Thank you.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</div>
+</div>
+
+<script>
+function show(id, el) {
+  document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  el.classList.add('active');
+  window.scrollTo(0, 0);
+}
+let current = 0;
+const slides = document.querySelectorAll('.post-slide');
+const dots = document.querySelectorAll('.post-dot');
+const total = slides.length;
+function changeSlide(dir) {
+  slides[current].classList.remove('active');
+  dots[current].classList.remove('active');
+  current = Math.max(0, Math.min(total - 1, current + dir));
+  slides[current].classList.add('active');
+  dots[current].classList.add('active');
+  document.getElementById('prevBtn').disabled = current === 0;
+  document.getElementById('nextBtn').disabled = current === total - 1;
+}
+document.querySelectorAll('.copy-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const body = btn.closest('.post-card').querySelector('.post-body');
+    navigator.clipboard.writeText(body.innerText).then(() => {
+      btn.textContent = 'Copied';
+      btn.classList.add('copied');
+      setTimeout(() => { btn.textContent = 'Copy post'; btn.classList.remove('copied'); }, 2000);
+    });
+  });
+});
+</script>
+</body>
+</html>
